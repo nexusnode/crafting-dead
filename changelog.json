@@ -1,0 +1,294 @@
+[
+  {
+    "label": "menu.changelog.current.label",
+    "title": "menu.changelog.current.title",
+    "description": "menu.changelog.current.description",
+    "sections": [
+      {
+        "title": "menu.changelog.added",
+        "entries": [
+          "menu.changelog.current.offline",
+          "menu.changelog.current.factions"
+        ]
+      },
+      {
+        "title": "menu.changelog.changed",
+        "entries": [
+          "menu.changelog.current.home",
+          "menu.changelog.current.servers",
+          "menu.changelog.current.settings",
+          "menu.changelog.current.loading"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Modpack 1.2.0",
+    "title": "Base building & raids",
+    "description": "Build a base from blueprints, share it with your team and defend it against raids.",
+    "sections": [
+      {
+        "title": "Building your base",
+        "entries": [
+          "Use blueprints to place walls, platforms, slabs, stairs, doors and doorway walls.",
+          "Furnish your base with sleeping bags, campfires, furnaces, water pumps and signs.",
+          "Choose from four building tiers — wood, stone, metal and concrete.",
+          "Blueprints snap into place more reliably. Previews show where you can build."
+        ]
+      },
+      {
+        "title": "Managing your team",
+        "entries": [
+          "Use the Base Center to add members, assign roles and permissions, or transfer ownership.",
+          "Manage recipes and search for items in the base crafting menu.",
+          "Bases load and sync more reliably, including changes to members and permissions."
+        ]
+      },
+      {
+        "title": "Raids & defenses",
+        "entries": [
+          "Protect your base with shields and repair damaged structures.",
+          "Raiders can damage bases with explosives. Destroyed bases drop resources in loot bags.",
+          "Base destruction and loot drops from the Base Center now work more reliably.",
+          "New wooden base chests store supplies and can take more damage."
+        ]
+      },
+      {
+        "title": "Resources & production",
+        "entries": [
+          "Metal and sulfur ore now appear in the world and respawn after mining.",
+          "Smelt metal ore into ingots in a base furnace. Use a water pump to collect water.",
+          "Furnaces and pumps process resources more reliably.",
+          "World resources spawn and replenish more consistently."
+        ]
+      },
+      {
+        "title": "Traders",
+        "entries": [
+          "Server owners can configure offers and stock in the new trader system.",
+          "Trading is more reliable. Several offers and purchase limits changed."
+        ]
+      },
+      {
+        "title": "C4 & grenades",
+        "entries": [
+          "Attach C4 to flies. Other players can see the charge on the fly.",
+          "You can shoot C4 and certain other explosives.",
+          "Grenades throw, bounce and collide more consistently.",
+          "Grenades rotate correctly in flight. C4 placement, behavior and rendering also improved."
+        ]
+      },
+      {
+        "title": "Combat & kill feed",
+        "entries": [
+          "The kill feed tracks explosive and environmental deaths more reliably.",
+          "Grenade kills now credit the correct player.",
+          "Weapon inspections animate more smoothly and stop when you switch weapons.",
+          "Inspecting a weapon no longer conflicts with reloading, removing a magazine, sprinting or aiming."
+        ]
+      },
+      {
+        "title": "Chat & controls",
+        "entries": [
+          "Chat translates messages into your selected language by default. You can turn it off.",
+          "Holograms support translations. Missing translations fall back more reliably.",
+          "You can adjust sensitivity while looking through binoculars.",
+          "Using binoculars no longer opens chests or activates levers and other blocks."
+        ]
+      },
+      {
+        "title": "Stability",
+        "entries": [
+          "Menus stay in sync more reliably.",
+          "Fixed client and server crashes, including crashes in the Immerse menu and server list."
+        ]
+      }
+    ],
+    "footer": "Thank you for playing Crafting Dead!"
+  },
+  {
+    "label": "Chernarus",
+    "title": "Open beta",
+    "description": "The Chernarus open beta introduced a large, open-world survival map.",
+    "sections": [
+      {
+        "title": "During the beta",
+        "entries": [
+          "Players could explore the map, loot supplies and fight the infected.",
+          "Loot placement was still changing. The announcement also mentioned safe zones and a planned Black Market.",
+          "A Hero and Bandit reputation system was in development.",
+          "The team expected frequent modpack updates and collected feedback and bug reports on Discord."
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Dead Island",
+    "title": "Beta launch",
+    "description": "Dead Island opened for beta testing.",
+    "sections": [
+      {
+        "title": "Community",
+        "entries": [
+          "The team shared beta details in the #dead-island channel on Discord.",
+          "Builders could apply on Discord to help expand and update the maps."
+        ]
+      }
+    ]
+  },
+  {
+    "label": "1.7.5",
+    "title": "Lamps & furniture",
+    "description": "This release updated Forge to 36.2.23 and expanded the options for decorating buildings.",
+    "sections": [
+      {
+        "title": "Modpack changes",
+        "entries": [
+          "Added Lamps and Furniture.",
+          "Updated SecurityCraft, Mekanism, Mobs and other mods.",
+          "Fixed several bugs."
+        ]
+      },
+      {
+        "title": "Community",
+        "entries": [
+          "The changelog was also available on the website.",
+          "The terms and conditions changed."
+        ]
+      }
+    ]
+  },
+  {
+    "label": "1.7.4 · Forge",
+    "title": "Security update",
+    "description": "Forge was updated to 36.2.20 to address Log4Shell."
+  },
+  {
+    "label": "1.7.4 · Mods",
+    "title": "Mobs & furniture",
+    "description": "Alex’s Mobs replaced Better Animals Plus. The team removed Macaw’s Furniture because of a bug."
+  },
+  {
+    "label": "1.7.3",
+    "title": "Crash fix",
+    "description": "The team removed Sodium to prevent crashes. Several other mods received updates."
+  },
+  {
+    "label": "1.7.2",
+    "title": "Farming & building",
+    "description": "This release expanded farming and building options.",
+    "sections": [
+      {
+        "title": "Added",
+        "entries": [
+          "The rest of Pam’s HarvestCraft.",
+          "Vanilla Builders Extension.",
+          "Sodium to improve performance."
+        ]
+      },
+      {
+        "title": "Plans at the time",
+        "entries": [
+          "The team was porting legacy maps, including Dead Island and Atlanta.",
+          "The team expected to finish new gun models in October and add them between mid-January and February."
+        ]
+      }
+    ],
+    "footer": "— Sm0keySa1m0n"
+  },
+  {
+    "label": "1.7.1",
+    "title": "Survival changes",
+    "description": "This release removed Tough As Nails from the modpack."
+  },
+  {
+    "label": "1.7.0",
+    "title": "Backpacks & survival",
+    "description": "Traveler’s Backpack and Tough As Nails joined the modpack. Several other mods received updates."
+  },
+  {
+    "label": "1.6.0",
+    "title": "Maps & crafting",
+    "description": "JourneyMap replaced Xaero’s World Map.",
+    "sections": [
+      {
+        "title": "Added",
+        "entries": [
+          "Pam’s HarvestCraft 2 – Crops.",
+          "Applied Energistics.",
+          "Cooking for Blockheads.",
+          "Tinkers’ Construct."
+        ]
+      }
+    ],
+    "footer": "— Sm0keySa1m0n"
+  },
+  {
+    "label": "1.5.0",
+    "title": "Vehicles & combat",
+    "description": "This release added MrCrayfish’s Vehicle Mod and updated Core, Survival and Immerse.",
+    "sections": [
+      {
+        "title": "Gameplay",
+        "entries": [
+          "Adjusted zombie spawn rates and changed supply drop radio recipes.",
+          "Disabled fire damage and fire spread.",
+          "Added Russian translations."
+        ]
+      },
+      {
+        "title": "Fixes",
+        "entries": [
+          "The HUD rounds health and armor values correctly.",
+          "Fixed a bug that affected gunfire.",
+          "Removed debug output and fixed issues with tasks running at the same time."
+        ]
+      }
+    ],
+    "footer": "— Sm0keySa1m0n"
+  },
+  {
+    "label": "1.4.0",
+    "title": "Fire & player stats",
+    "description": "Players kept their stats when traveling between dimensions.",
+    "sections": [
+      {
+        "title": "Fixes",
+        "entries": [
+          "Fire no longer crashes the game.",
+          "Iron ore smelts correctly again.",
+          "Fixed weapon fire rates and the vest inventory screen."
+        ]
+      },
+      {
+        "title": "In development at the time",
+        "entries": [
+          "Work had started on a base system while the team waited for new gun models."
+        ]
+      }
+    ],
+    "footer": "— Sm0keySa1m0n"
+  },
+  {
+    "label": "1.2.0 · Immerse",
+    "title": "Game modes",
+    "description": "The first full release of Immerse introduced a new main menu and game modes.",
+    "sections": [
+      {
+        "title": "Ways to play",
+        "entries": [
+          "The Play menu offered one Team Deathmatch server, with more planned.",
+          "Players could also join the alpha server, host a server or play solo."
+        ]
+      },
+      {
+        "title": "In development at the time",
+        "entries": [
+          "The team was preparing maps for the official survival servers.",
+          "New gun models were planned to replace the original 1.6.4 models, which had visual issues after conversion to 1.16."
+        ]
+      }
+    ],
+    "footer": "— Sm0keySa1m0n"
+  }
+]
