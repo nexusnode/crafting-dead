@@ -1,6 +1,123 @@
 [
   {
     "label": "menu.changelog.current.label",
+    "title": "Point Blank & survival",
+    "description": "Find Point Blank guns in loot boxes, at traders and on armed zombies.",
+    "sections": [
+      {
+        "title": "Point Blank combat",
+        "entries": [
+          "By default, R reloads, J unloads and B switches fire modes.",
+          "Use Z to lean left and C to lean right. Hold X to crawl.",
+          "Hold a gun and select Modify weapon in your inventory to fit sights and other attachments.",
+          "Aiming no longer picks up loot. Use Vicinity to grab items while holding a gun.",
+          "Hit detection now accounts for movement, body position and connection delays."
+        ]
+      },
+      {
+        "title": "Magazines & reloads",
+        "entries": [
+          "Reloading checks your vest, then your pockets. It skips magazines in your backpack.",
+          "When you swap magazines, the old one keeps its remaining rounds.",
+          "Each magazine or shell now counts as loaded when it slides into place.",
+          "On shotguns that load one shell at a time, firing interrupts the reload without wasting shells."
+        ]
+      },
+      {
+        "title": "Loot boxes & supply drops",
+        "entries": [
+          "Search police boxes for a first gun and military boxes for rifles. Gun kits include matching ammo.",
+          "Look for spears and spiked bats in town or combat knives and tomahawks in military loot.",
+          "Each box gives one reward, sometimes a whole gun kit. Supply drops contain several items.",
+          "Armory drops include a gun kit. Military drops can contain ammo and attachments instead.",
+          "Default refill times are 3 minutes for civilian boxes, 4 for medical, 5 for rare civilian, 6 for police and 8 for military."
+        ]
+      },
+      {
+        "title": "Zombie drops",
+        "entries": [
+          "Every zombie has an 80% chance to drop basic supplies such as scrap, food or bandages.",
+          "If you kill an armed zombie, it can drop its gun with any ammo left inside.",
+          "Gun drop chances are 15% for pistols, 10% for most rifles and 5% for the MK14 EBR or MK48.",
+          "Armed zombies can also drop several pieces of clothing and gear at once."
+        ]
+      },
+      {
+        "title": "Shopping & selling",
+        "entries": [
+          "Buy medicine from the Doctor, food from the Food Trader and backpacks from the Equipment Trader.",
+          "The Arms Trader sells unloaded guns and full magazines. Check that they match before buying.",
+          "At default prices, a Glock 17 costs $450 and a full 17-round magazine costs $70.",
+          "Trade scrap metal for a changing selection of guns, magazines, scopes and suppressors.",
+          "If you can use Sell all, review the sale first. It includes items in your vest and backpack."
+        ]
+      },
+      {
+        "title": "Inventory & equipment",
+        "entries": [
+          "Access your vest and backpack while crafting or trading.",
+          "Search the Guide for survival tips or open Recipes to see which materials you still need.",
+          "Clothing, vests and backpacks have new models. Light and armored tactical vests each come in five colors.",
+          "Your Scuba Mask now needs an air tank in the backpack slot. Refill it at an Air Compressor.",
+          "Manage voice chat groups and adjust each player's volume from your inventory."
+        ]
+      },
+      {
+        "title": "Stamina & skills",
+        "entries": [
+          "Sprinting, swimming, jumping, aiming and firing use stamina. Walk or rest to recover.",
+          "Earn XP by looting, crafting and fighting zombies. Level up to spend points in Skills.",
+          "Endurance reduces stamina use, Medicine speeds up treatment and weapon skills reduce recoil."
+        ]
+      },
+      {
+        "title": "Travel & base defense",
+        "entries": [
+          "After death, you return to spawn. Visit the Spawn Map NPC for a free random drop.",
+          "You can also pay to travel to a map sector or one of your available sleeping bags.",
+          "Right-click your tamed horse and select Access to let friends ride it and use its storage.",
+          "Check civilian boxes for supplies. Builder drops include logs, stone, scrap and blueprints.",
+          "Power turrets with a generator and solar panels. Load them with ammo and choose their targets."
+        ]
+      },
+      {
+        "title": "Server & performance",
+        "entries": [
+          "You receive $800 on your first visit to a new world.",
+          "Use /kit or /kits to see available kits and remaining wait times.",
+          "The shared cooldown for /tpa and /tpahere starts only after a successful teleport.",
+          "The server saves player data in the background to reduce pauses during world saves and logouts.",
+          "Drawing weapons and gear takes less processing power in crowds of players and zombies."
+        ]
+      },
+      {
+        "title": "Menus & loading",
+        "entries": [
+          "When “Begin your story” appears after loading, click or press Enter or Space to continue.",
+          "If your mods don't match the server, the game lists which ones to add, remove or update.",
+          "The changelog checks for updates online and saves a copy you can read offline.",
+          "The main menu asks before closing the game. Press Escape to cancel."
+        ]
+      },
+      {
+        "title": "Settings",
+        "entries": [
+          "On first launch, field of view defaults to 110 and view bobbing is off.",
+          "Search Key Binds or use the Conflicts filter to find controls that share a key.",
+          "One Aiming Sensitivity slider controls both Point Blank and Crafting Dead guns."
+        ]
+      },
+      {
+        "title": "Christmas",
+        "entries": [
+          "From December 1 through January 1, watch for snow and Santa's sleigh on the main menu.",
+          "Turn off Seasonal Music under Settings → Audio to hear the regular soundtrack with the winter scenery."
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Menu preview",
     "title": "menu.changelog.current.title",
     "description": "menu.changelog.current.description",
     "sections": [
