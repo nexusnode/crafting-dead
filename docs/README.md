@@ -1,67 +1,65 @@
-![Crafting Dead Logo](./image/crafting-dead-logo.png)  
+<h1 align="center">
+  <a href="https://craftingdead.com/"><img src="./image/crafting-dead.jpg" width="100%" alt="Crafting Dead · Minecraft Java Edition"></a>
+</h1>
 
-[Now in English] [切换为简体中文](./README_zh_cn.md)  
+<p align="center">
+  <a href="https://craftingdead.com/play"><picture><source media="(max-width: 600px)" srcset="./image/play-small.png"><img src="./image/play.png" width="32%" alt="Play Crafting Dead"></picture></a>
+  <a href="https://craftingdead.com/wiki"><picture><source media="(max-width: 600px)" srcset="./image/guide-small.png"><img src="./image/survival-wiki.png" width="32%" alt="Survival wiki"></picture></a>
+  <a href="https://discord.gg/HJrKREwJym"><picture><source media="(max-width: 600px)" srcset="./image/discord-small.png"><img src="./image/discord.png" width="32%" alt="Join the Crafting Dead Discord"></picture></a>
+</p>
 
-Starting out as a mod for Minecraft 1.5, Crafting Dead has been around for many years now. It was built on F3RULLO's Gun Mod, one of the first gun mods on the Minecraft scene and has been growing ever since, constantly being enhanced with more content and features.
+<p align="center">
+  <a href="https://craftingdead.com/news">News</a> ·
+  <a href="https://craftingdead.com/forums">Forums</a> ·
+  <a href="https://craftingdead.com/status">Status</a> ·
+  <a href="./README_zh_cn.md" lang="zh-CN">简体中文</a>
+</p>
 
-Crafting Dead adds in a multitude of zombies and guns, along with cosmetics and medical supplies. The guns are fully customisable with attachments and paints; they are competitive ready with accurate hit detection, latency compensation and recoil. Medical supplies include first aid kits, adrenaline and bandages enabling you to quickly escape, attack and recover from combat situations.
+**Crafting Dead** is a zombie survival mod for Minecraft Java Edition. Scavenge for food, customize your rifle and keep a bandage on your hotbar. In a quiet town, one shot can save a teammate and give away your position.
 
-# Discord
-![Discord Banner 2](https://discordapp.com/api/guilds/473735245636698153/widget.png?style=banner2)
+## Play the modpack
 
-[Click here to join](https://discord.gg/craftingdead)
+1. Open the [official Crafting Dead modpack on CurseForge](https://www.curseforge.com/minecraft/modpacks/crafting-dead-modpack) and choose **Install**.
+2. Launch the new profile in the CurseForge app with your Minecraft Java account.
+3. Playing together? Match the pack version to your server before joining.
 
-# Contributing
-Pull requests are always welcome, however please adhere to the following guidlines:
-* Use the [Google style guide](https://github.com/google/styleguide)
-* Add `@Override` annotations where appropriate to make overrides explicitly clear
-* Rename semi-obfuscated variables (e.g. p_77624_1_) to meaningful names
-* Turn on compiler warnings; resolve all of them (raw types, resource leaks, unused imports, unused variables etc.)
-* Always use `this` keyword to make code as clear/readable as possible and to avoid ambiguous naming conflicts (which can go without notice)
-* Always use curly braces `{}` around if statements to make them clearer and easily expandable, e.g. 
-```java
-if(foo) {
-  bar();
-}
-```
-instead of 
-```java
-if(foo)
-  bar();
-```
+See the [installation guide](https://craftingdead.com/play) for setup help and separate playtest instructions. You can [find a team](https://craftingdead.com/forums/find-a-team) on the forums.
 
-* Names of fields being used as constants should be all upper-case, with underscores separating words. The following are considered to be constants:
-1. All `static final` primitive types (Remember that all interface fields are inherently static final).
-2. All `static final` object reference types that are never followed by "`.`" (dot).
-3. All `static final` arrays that are never followed by "`[`" (opening square bracket).
+<a href="https://craftingdead.com/wiki"><img src="./image/field-kit.jpg" width="100%" alt="A lookout over the valley, a rifle on the workbench and a medical supply crate"></a>
 
-Examples of constants:
-`MIN_VALUE, MAX_BUFFER_SIZE, OPTIONS_FILE_NAME`
+## Out in the field
 
-Examples of non-constants:
-`logger, clientConfig`
+- **[Scout a route](https://craftingdead.com/wiki/start)** · Pick a landmark where your group can meet if you get separated. Look for water before heading into town.
+- **[Set up your weapon](https://craftingdead.com/wiki/guns)** · Match the magazine to your rifle, then compare attachments at the gun bench.
+- **[Treat an injury](https://craftingdead.com/wiki/medical)** · Stop bleeding with a clean rag. If you need a first aid kit, ask a teammate to watch the door.
 
-# License
-Crafting Dead is licensed under LICENSE.txt for more information. You may use Crafting Dead in modpacks, reviews or any other medium as long as you obide by the terms of the license. Commercial use of the mod must be authorised by NEXUSNODE Directors (Brad Hunter).
+Browse the [item and recipe index](https://craftingdead.com/wiki/items) for ingredients and weapon stats. The wiki covers the Alpha build, so some details vary by pack version.
 
-Commercial use is any reproduction or purpose that is marketed, promoted, or sold and incorporates a financial transaction. You can use Crafting Dead for personal use, To host a server for friends for example, But not to use the mod or mod pack in any way that gives you a financial advantage, neither can you use or modify the code and re-sell it which will allow others to gain a financial advantage. Any use of the Crafting Dead mod other than within the official Crafting Dead Mod pack is for personal use, none of our work or assets can be used in any way that will allow the person commercial advantage or monetary compensation.
+## Source code
 
-Crafting dead is protected under copyright law in over 179 countries under the Berne Convention, TRIPS & WTO. 
+The `1.18.x` branch targets **Minecraft 1.18.2** and **Forge 40.3.0**. Use **JDK 17** and the included Gradle wrapper.
 
-Any Youtubers or Twitch streamers are welcome to create videos using our mods and monetize them, However you will need to ensure that you link the official pack/mod in the video description. You are welcome to create your own pack using this mod without authrorisation as long as it is soley used as a private server and your finantial advantage comes soley from video monetization. 
+| Module | Responsibilities |
+| --- | --- |
+| [Core](../crafting-dead-core) | Firearms, attachments, equipment and combat |
+| [Survival](../crafting-dead-survival) | Zombie variants, loot and survival mechanics |
+| [Decoration](../crafting-dead-decoration) | Furniture, props and building blocks |
+| [WorldGuard](../crafting-dead-worldguard) | Region flags for shooting, infection, thirst and other server rules |
 
-Please contact brad@nexusnode.com or Brad#8888 on Discord if you have any questions or concerns. Commercial use through the official modpack is granted (Such as adding servers through the official modpack) anything that falls outside of the official modpack requires authrorisation. 
+[Build and contribution guide](./CONTRIBUTING.md) · [Build history](https://github.com/nexusnode/crafting-dead/actions/workflows/crafting-dead.yml) · [GitHub Discussions](https://github.com/nexusnode/crafting-dead/discussions)
 
-# Credit
-- NEXUSNODE
-- CakeBrains
-- Sm0keySa1m0n
-- Arzio
-- F3RULLO14
+## Help and bug reports
 
-# YourKit
-YourKit supports open source projects with innovative and intelligent tools
-for monitoring and profiling Java and .NET applications.
-YourKit is the creator of [YourKit Java Profiler](https://www.yourkit.com/java/profiler/), [YourKit .NET Profiler](https://www.yourkit.com/.net/profiler/), and [YourKit YouMonitor](https://www.yourkit.com/youmonitor/).
+- **Installation and gameplay.** Ask in [Help & Support](https://craftingdead.com/forums/help).
+- **Code bugs.** [Search existing issues](https://github.com/nexusnode/crafting-dead/issues) before opening a new one. Include your version, steps to reproduce and what happened.
+- **Account problems.** Use the [private report form](https://craftingdead.com/bugs). Keep passwords, link codes and recovery keys out of reports.
 
-![YourKit Logo](https://www.yourkit.com/images/yklogo.png)
+---
+
+Crafting Dead started on Minecraft 1.5 with F3RULLO’s Gun Mod. Thanks to **NEXUSNODE**, **CakeBrains**, **Sm0keySa1m0n**, **Arzio**, **F3RULLO14**, **Hallzmine** and [everyone who has contributed](https://github.com/nexusnode/crafting-dead/graphs/contributors).
+
+Read the [NEXUSNODE license](../LICENSE.txt) for the terms of use. For videos and streams, credit the [official modpack](https://www.curseforge.com/minecraft/modpacks/crafting-dead-modpack) in the description. [Contact NEXUSNODE](mailto:brad@nexusnode.com) about commercial use or permissions.
+
+<a href="https://www.yourkit.com/"><img src="https://www.yourkit.com/images/yklogo.png" width="88" alt="YourKit"></a>
+
+Thank you to YourKit for supporting the project with [Java Profiler](https://www.yourkit.com/java/profiler/), [.NET Profiler](https://www.yourkit.com/dotnet-profiler/features/) and [YouMonitor](https://www.yourkit.com/youmonitor/download/).
