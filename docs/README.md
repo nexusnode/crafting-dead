@@ -56,7 +56,7 @@ The `1.18.x` branch targets **Minecraft 1.18.2** and **Forge 40.3.0**. Use **JDK
 
 ---
 
-Crafting Dead started on Minecraft 1.5 with F3RULLO’s Gun Mod. Thanks to **NEXUSNODE**, **CakeBrains**, **Sm0keySa1m0n**, **Arzio**, **F3RULLO14**, **Hallzmine** and [everyone who has contributed](https://github.com/nexusnode/crafting-dead/graphs/contributors).
+Thanks to **NEXUSNODE**, **Brad**, **Sm0keySa1m0n**, **Nuklear71**, and [everyone who has contributed](https://github.com/nexusnode/crafting-dead/graphs/contributors).
 
 Read the [NEXUSNODE license](../LICENSE.txt) for the terms of use. For videos and streams, credit the [official modpack](https://www.curseforge.com/minecraft/modpacks/crafting-dead-modpack) in the description. [Contact NEXUSNODE](mailto:brad@nexusnode.com) about commercial use or permissions.
 
